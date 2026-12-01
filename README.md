@@ -12,7 +12,7 @@ Both SaaS products are fictional and implemented locally. The REST calls, valida
 
 A **111-second** continuous demonstration of setup, signed synchronization, duplicate replay, service failure, recovery, and confirmed reset. It includes a visible animated pointer, narration, and optional English captions.
 
-**Publication pending:** the Pages address above is proposed and is not live yet. The [narrated MP4](docs/media/demo-narrated.mp4) and [version with visible captions](docs/media/demo-narrated-captioned.mp4) are available in this checkout. They will be available from GitHub after the reviewed files are pushed and the repository is made public. See the [publication plan](docs/PAGES_PUBLICATION.md).
+Watch directly in your browser with optional closed captions, or download the [narrated MP4](https://cori-mattstedt.github.io/02-LaunchPad/media/demo-narrated.mp4) or [version with visible captions](https://cori-mattstedt.github.io/02-LaunchPad/media/demo-narrated-captioned.mp4). No sign-in is required. See the [verified public release record](docs/PUBLIC_RELEASE.md).
 
 [SRT captions](docs/media/demo-captions.srt) · [WebVTT captions](docs/media/demo-captions.vtt) · [Video verification](docs/media/narrated-evidence.json) · [API reference](docs/API.md) · [Architecture](docs/ARCHITECTURE.md)
 

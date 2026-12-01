@@ -1,6 +1,6 @@
 # GitHub Pages showcase
 
-The public project lives at [GitHub](https://github.com/Cori-Mattstedt/02-LaunchPad). The intended showcase address is [cori-mattstedt.github.io/02-LaunchPad](https://cori-mattstedt.github.io/02-LaunchPad/). Publication and live verification are recorded in [the public release record](PUBLIC_RELEASE.md).
+The public project lives at [GitHub](https://github.com/Cori-Mattstedt/02-LaunchPad). The live showcase is [cori-mattstedt.github.io/02-LaunchPad](https://cori-mattstedt.github.io/02-LaunchPad/). Publication and signed-out verification are recorded in [the public release record](PUBLIC_RELEASE.md).
 
 The showcase embeds the narrated H.264/AAC MP4, optional English WebVTT captions, a captioned MP4 alternative, genuine screenshots, and links to source and engineering documentation. Its small progressive Play enhancement loads video on demand; native controls remain available without JavaScript. The genuine poster is extracted from the original recording at 108 seconds.
 
