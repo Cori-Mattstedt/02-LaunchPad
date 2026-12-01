@@ -12,4 +12,23 @@ Public audit/engineering copies carry explicit notices. Personal contact metadat
 
 ## Publication status
 
-Fresh installation, local regression tests, media playback, privacy checks, new repository CI, and signed-out Pages verification are pending execution for this clean snapshot. Results will be recorded here after they actually complete. No currently unverified public URL is claimed to be live.
+Clean-snapshot verification completed locally on **2026-12-01**:
+
+| Check | Measured result |
+| --- | --- |
+| Fresh Python dependency installation | Locked requirements installed in a new virtual environment |
+| Backend integration/regression tests | **43 passed in 66.56 seconds** |
+| Fresh npm installation | **131 packages**, zero installation-audit findings |
+| Frontend tests | **11 passed**, 3 files, 3.47 seconds |
+| Production build | TypeScript and Vite passed; Vite 2.28 seconds |
+| Existing integration walkthrough | **9 checkpoints passed**, 33.41 seconds; no recording regenerated |
+| Static deployment artifact | **22 files**, approximately 18.5 MB; all showcase links/assets, desktop/mobile layouts, seeking, 25 caption cues and byte ranges passed |
+| Original WebM | 111.08 seconds, 1440 × 1000; playback and seeking passed |
+| Both narrated MP4s | Playback, five seeks each, actual decoded audio and 25 WebVTT cues verified |
+| Media privacy | Metadata reviewed for 20 video/image assets; no identified private email or machine-path metadata found |
+| Public source/history privacy | All snapshot and local Git-object bytes reviewed; no identified private email, private commit objects, old PR links, or unnecessary machine paths found |
+| Preserved application/test/media files | **43 files** exactly match the approved source Git blobs, including the original films, captions, screenshots, license, application and tests |
+
+The fresh repository begins with new publication history and contains no imported private commit graph or object database. Identical approved source files naturally retain identical content hashes. Privacy scans cover all Git objects, including unreachable ones; text-pattern checks are supplemented by metadata and representative visual review. This is a bounded review, not a guarantee against every possible form of hidden data.
+
+New remote CI and signed-out GitHub Pages access are still pending. No currently unverified public URL is claimed to be live.
