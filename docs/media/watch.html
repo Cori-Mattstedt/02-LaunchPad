@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LaunchPad — browser demonstration</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #13251e;
+        color: #f0f4e8;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1440px;
+        margin: auto;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 8px;
+      }
+      p {
+        color: #c7d3c1;
+        max-width: 1000px;
+      }
+      video {
+        display: block;
+        width: 100%;
+        max-height: 80vh;
+        background: #09140e;
+        border: 1px solid #577149;
+        border-radius: 12px;
+        margin: 24px 0;
+      }
+      a {
+        color: #d5e7ad;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>LaunchPad</h1>
+      <p>
+        A continuous recording of real browser interactions against an isolated local SaaS
+        integration simulator. The SaaS products and failure switches are fictional; HTTP delivery,
+        signatures, retries, recovery, and reset are working implementations. No AI model is
+        involved.
+      </p>
+      <video controls preload="metadata" poster="overview.png">
+        <source src="demo.webm" type="video/webm" />
+        Your browser does not support WebM. <a href="demo.webm">Download the recording</a>.
+      </video>
+      <p>
+        No audio track is included. <a href="NARRATION.md">Timed narration script</a> ·
+        <a href="evidence.json">Run evidence</a>
+      </p>
+    </main>
+  </body>
+</html>

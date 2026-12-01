@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:03.300 --> 00:00:06.930
+LaunchPad is a local SaaS integration
+engineering simulator.
+
+00:00:07.400 --> 00:00:08.750
+Both products are fictional.
+
+00:00:09.280 --> 00:00:12.790
+The API calls, event delivery, and
+recovery are real,
+
+00:00:13.040 --> 00:00:14.790
+and the project does not use AI.
+
+00:00:16.350 --> 00:00:20.760
+The setup wizard authenticates to CRM and
+Support over HTTP.
+
+00:00:21.500 --> 00:00:24.920
+These status codes and latencies come from
+the running services.
+
+00:00:27.000 --> 00:00:30.740
+The data contract translates contact
+fields into customer fields.
+
+00:00:31.110 --> 00:00:35.380
+Each event preserves its mapping revision
+so retries remain reproducible.
+
+00:00:35.700 --> 00:00:39.213
+Creating a contact saves its outbox event
+transactionally.
+
+00:00:39.450 --> 00:00:41.640
+A worker signs and delivers the webhook;
+
+00:00:41.970 --> 00:00:44.940
+the receiver validates it and writes the
+Support customer.
+
+00:00:45.400 --> 00:00:48.480
+Replaying the identical event adds a
+delivery attempt,
+
+00:00:48.750 --> 00:00:50.780
+but the customer count stays at one.
+
+00:00:51.070 --> 00:00:55.500
+Inbox deduplication and destination
+idempotency protect the handoff.
+
+00:01:01.000 --> 00:01:03.600
+Now Support returns a controlled service
+error.
+
+00:01:04.350 --> 00:01:06.220
+These are real 503 responses.
+
+00:01:09.850 --> 00:01:12.180
+The worker retries after increasing
+delays.
+
+00:01:17.300 --> 00:01:20.570
+The earlier failures remain available as
+debugging evidence.
+
+00:01:24.100 --> 00:01:25.530
+After restoring the service,
+
+00:01:27.050 --> 00:01:28.630
+replay succeeds with 200.
+
+00:01:30.200 --> 00:01:35.030
+Reset requires explicit confirmation and
+replaces only app-owned demo data.
+
+00:01:35.500 --> 00:01:36.620
+It waits for active work
+
+00:01:36.640 --> 00:01:40.250
+and queues fresh synthetic contacts
+through the same integration.
+
+00:01:41.550 --> 00:01:46.830
+LaunchPad demonstrates API integration,
+data contracts, webhook security,
+
+00:01:46.980 --> 00:01:50.310
+and operational recovery in a repeatable
+engineering portfolio.

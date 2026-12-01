@@ -1,0 +1,448 @@
+{
+  "run_id": "2026-12-01T13-44-33-155Z-a500a8a1",
+  "recorded_at": "2026-12-01T13:44:33.166Z",
+  "mode": "paced demonstration",
+  "browser": "Playwright Chromium",
+  "video_recorded": true,
+  "steps": [
+    {
+      "name": "isolated fresh workspace",
+      "elapsed_seconds": 0.06,
+      "contacts": 0
+    },
+    {
+      "name": "authenticated connections",
+      "elapsed_seconds": 14.78,
+      "crm_status": 200,
+      "support_status": 200
+    },
+    {
+      "name": "validated mapping reviewed",
+      "elapsed_seconds": 25.56,
+      "mapping": {
+        "name": "full_name",
+        "email": "email",
+        "organization": "company",
+        "tier": "plan"
+      }
+    },
+    {
+      "name": "signed webhook synchronized a fictional contact",
+      "elapsed_seconds": 37.52,
+      "event_id": "5185ed0f-7e40-4b1a-b1b6-64f7ef4db076",
+      "source_id": "a47022ba-732e-4adc-a2be-4b282662033a",
+      "customers": 1
+    },
+    {
+      "name": "duplicate protection",
+      "elapsed_seconds": 43.44,
+      "attempts": 2,
+      "customers_before": 1,
+      "customers_after": 1,
+      "immutable_payload": true
+    },
+    {
+      "name": "controlled service outage and automatic retries",
+      "elapsed_seconds": 74.13,
+      "event_id": "8f79fa5b-4924-451c-9e34-4aac4da7874e",
+      "attempt_codes": [
+        503,
+        503,
+        503,
+        503
+      ],
+      "attempt_times": [
+        1796132734.7248237,
+        1796132737.3400927,
+        1796132741.9951966,
+        1796132750.7633076
+      ]
+    },
+    {
+      "name": "successful recovery",
+      "elapsed_seconds": 84.71,
+      "event_id": "8f79fa5b-4924-451c-9e34-4aac4da7874e",
+      "attempt_codes": [
+        503,
+        503,
+        503,
+        503,
+        200
+      ]
+    },
+    {
+      "name": "confirmed scoped reset",
+      "elapsed_seconds": 97.34,
+      "owned_contacts_replaced": 2,
+      "new_contacts": 3,
+      "synced_customers": 3
+    },
+    {
+      "name": "verified portfolio overview",
+      "elapsed_seconds": 103.6,
+      "checklist": "4/4",
+      "connection_checks": "both passed",
+      "pending_events": 0,
+      "synced_customers": 3,
+      "worker": "healthy"
+    }
+  ],
+  "screenshots": [
+    "connections.png",
+    "mapping.png",
+    "duplicate.png",
+    "failure.png",
+    "recovery.png",
+    "reset.png",
+    "overview.png"
+  ],
+  "actions": [
+    {
+      "start_seconds": 5.01,
+      "end_seconds": 5.938,
+      "target": {
+        "x": 18,
+        "y": 278.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 12.008,
+      "end_seconds": 12.907,
+      "target": {
+        "x": 1263.90625,
+        "y": 684.375,
+        "width": 105.09375,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 13.172,
+      "end_seconds": 14.061,
+      "target": {
+        "x": 602,
+        "y": 563.78125,
+        "width": 173.1875,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 22.003,
+      "end_seconds": 22.909,
+      "target": {
+        "x": 1263.90625,
+        "y": 660.28125,
+        "width": 105.09375,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 23.163,
+      "end_seconds": 24.055,
+      "target": {
+        "x": 602,
+        "y": 623.375,
+        "width": 151.84375,
+        "height": 24.5
+      }
+    },
+    {
+      "start_seconds": 24.357,
+      "end_seconds": 25.27,
+      "target": {
+        "x": 802.625,
+        "y": 644.6875,
+        "width": 130.59375,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 30.009,
+      "end_seconds": 30.893,
+      "target": {
+        "x": 18,
+        "y": 278.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 31.153,
+      "end_seconds": 32.056,
+      "target": {
+        "x": 1263.90625,
+        "y": 705.875,
+        "width": 105.09375,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 32.314,
+      "end_seconds": 33.212,
+      "target": {
+        "x": 905.875,
+        "y": 567.875,
+        "width": 159.234375,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 36.344,
+      "end_seconds": 37.227,
+      "target": {
+        "x": 1174.34375,
+        "y": 685.375,
+        "width": 194.65625,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 40.012,
+      "end_seconds": 40.906,
+      "target": {
+        "x": 308,
+        "y": 845.375,
+        "width": 172.015625,
+        "height": 30
+      }
+    },
+    {
+      "start_seconds": 41.166,
+      "end_seconds": 42.047,
+      "target": {
+        "x": 908,
+        "y": 892.59375,
+        "width": 504,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 52.01,
+      "end_seconds": 52.893,
+      "target": {
+        "x": 1381,
+        "y": 28,
+        "width": 31,
+        "height": 31
+      }
+    },
+    {
+      "start_seconds": 53.151,
+      "end_seconds": 54.042,
+      "target": {
+        "x": 18,
+        "y": 422.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 54.296,
+      "end_seconds": 55.173,
+      "target": {
+        "x": 1069,
+        "y": 676.984375,
+        "width": 308,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 55.437,
+      "end_seconds": 56.327,
+      "target": {
+        "x": 1221.484375,
+        "y": 774.984375,
+        "width": 177.515625,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 56.689,
+      "end_seconds": 57.595,
+      "target": {
+        "x": 308,
+        "y": 350.1875,
+        "width": 172.015625,
+        "height": 30
+      }
+    },
+    {
+      "start_seconds": 77.003,
+      "end_seconds": 77.89,
+      "target": {
+        "x": 1381,
+        "y": 28,
+        "width": 31,
+        "height": 31
+      }
+    },
+    {
+      "start_seconds": 78.15,
+      "end_seconds": 79.036,
+      "target": {
+        "x": 18,
+        "y": 422.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 79.293,
+      "end_seconds": 80.175,
+      "target": {
+        "x": 1234.453125,
+        "y": 248.9375,
+        "width": 142.546875,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 80.438,
+      "end_seconds": 81.335,
+      "target": {
+        "x": 18,
+        "y": 374.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 81.586,
+      "end_seconds": 82.485,
+      "target": {
+        "x": 308,
+        "y": 350.1875,
+        "width": 172.015625,
+        "height": 30
+      }
+    },
+    {
+      "start_seconds": 82.744,
+      "end_seconds": 83.625,
+      "target": {
+        "x": 908,
+        "y": 1235.59375,
+        "width": 504,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 84.714,
+      "end_seconds": 85.6,
+      "target": {
+        "x": 1381,
+        "y": 28,
+        "width": 31,
+        "height": 31
+      }
+    },
+    {
+      "start_seconds": 85.856,
+      "end_seconds": 86.759,
+      "target": {
+        "x": 1102.8125,
+        "y": 18,
+        "width": 127.109375,
+        "height": 37
+      }
+    },
+    {
+      "start_seconds": 90.007,
+      "end_seconds": 90.92,
+      "target": {
+        "x": 439,
+        "y": 705.546875,
+        "width": 562,
+        "height": 47.09375
+      }
+    },
+    {
+      "start_seconds": 92.805,
+      "end_seconds": 93.702,
+      "target": {
+        "x": 831.9375,
+        "y": 810.640625,
+        "width": 169.0625,
+        "height": 45.09375
+      }
+    },
+    {
+      "start_seconds": 97.341,
+      "end_seconds": 98.227,
+      "target": {
+        "x": 18,
+        "y": 278.5,
+        "width": 210,
+        "height": 43
+      }
+    },
+    {
+      "start_seconds": 98.48,
+      "end_seconds": 99.361,
+      "target": {
+        "x": 284,
+        "y": 293.1875,
+        "width": 250,
+        "height": 68.5
+      }
+    },
+    {
+      "start_seconds": 99.618,
+      "end_seconds": 100.519,
+      "target": {
+        "x": 602,
+        "y": 563.78125,
+        "width": 173.1875,
+        "height": 38.5
+      }
+    },
+    {
+      "start_seconds": 101.134,
+      "end_seconds": 102.032,
+      "target": {
+        "x": 284,
+        "y": 430.1875,
+        "width": 250,
+        "height": 68.5
+      }
+    },
+    {
+      "start_seconds": 102.287,
+      "end_seconds": 103.181,
+      "target": {
+        "x": 1174.34375,
+        "y": 685.375,
+        "width": 194.65625,
+        "height": 38.5
+      }
+    }
+  ],
+  "recording_decorations": {
+    "implementation": "Playwright native recordVideo.showActions",
+    "cursor": "pointer",
+    "duration": 850,
+    "style": {
+      "point": "width: 28px; height: 28px; border: 2px solid #2584b8; border-radius: 50%; background: rgba(37,132,184,.10); box-shadow: 0 0 0 3px rgba(255,255,255,.75)",
+      "highlight": "outline: 2px solid #2584b8; outline-offset: 3px; border-radius: 6px; background: rgba(37,132,184,.07)",
+      "title": "display: none"
+    }
+  },
+  "simulation": "Fictional local SaaS APIs and controlled failure toggles; actual HTTP, signed webhooks, storage, and browser interactions. No AI model calls.",
+  "source_commit": "redacted-private-source-revision",
+  "source_fingerprint_sha256": "a1505bb6419b349590bbbb92442d6d3090cc2f08413aca637a778f4f0bd1a4af",
+  "passed": true,
+  "duration_seconds": 108.01,
+  "browser_exceptions": [],
+  "browser_console_errors": [],
+  "raw_video_bytes": 14592030,
+  "video_bytes": 3009619,
+  "video_encoding": "VP9 CRF 32 re-encode of the continuous recording, including native Playwright cursor/action decorations; no cuts, speed changes, post-production overlays, or application-state edits",
+  "video_sha256": "396cec86b0391de1dc3d9d54f819923340cbef2d87bef6b0816fa28a746e4bf0",
+  "public_redaction": {
+    "notice": "Public redacted copy; capture outcomes, event IDs, timings and application fingerprint are unchanged. The original capture revision is retained privately.",
+    "fields": [
+      "source_commit"
+    ]
+  }
+}

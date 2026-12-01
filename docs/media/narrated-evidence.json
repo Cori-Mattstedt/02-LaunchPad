@@ -1,0 +1,305 @@
+{
+  "source_video": "demo.webm",
+  "source_video_sha256": "396cec86b0391de1dc3d9d54f819923340cbef2d87bef6b0816fa28a746e4bf0",
+  "source_unchanged": true,
+  "application_rerecorded": false,
+  "application_source_modified": false,
+  "tts": {
+    "engine": "kokoro-onnx 0.4.7",
+    "model": "Kokoro-82M v1.0 full precision ONNX",
+    "voice": "af_heart",
+    "language": "en-us",
+    "speed": 1.08,
+    "inference": "local CPU; no audio or narration uploaded"
+  },
+  "script_edits": [
+    "Failure explanation uses the source sentence up to increasing delays.",
+    "The earlier-failures sentence plays over the visible failed-event logs.",
+    "The generic closing summary plays during re-verification; its preceding final-screen sentence is omitted to avoid describing the final state early."
+  ],
+  "duration_seconds": 111.08,
+  "exports": {
+    "demo-narrated.mp4": {
+      "bytes": 6618028,
+      "sha256": "602314cb4f992b12674b45c25ccf11f537f07216718fe40a1b2b13feaa9db2d0",
+      "duration": 111.08,
+      "video_codec": "h264",
+      "video_profile": "High",
+      "audio_codec": "aac",
+      "audio_rate": 48000,
+      "width": 1440,
+      "height": 1000,
+      "frames": 2777,
+      "fps": 25.0,
+      "metadata": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "LaunchPad \u2014 SaaS Integration Engineering Demonstration",
+        "encoder": "Lavf63.1.102"
+      },
+      "decoded_audio_sha256": "SHA256=99f5efa548d84d5279773e3e66e9bda30844792f377c2fd9d28f47d4eea3ef0d",
+      "application_frame_ssim_vs_webm": 0.999262,
+      "complete_decode_passed": true
+    },
+    "demo-narrated-captioned.mp4": {
+      "bytes": 6815764,
+      "sha256": "266d25f6b05f80f0802796804b3047b560db2618d8380b0017ccd51511f06a22",
+      "duration": 111.08,
+      "video_codec": "h264",
+      "video_profile": "High",
+      "audio_codec": "aac",
+      "audio_rate": 48000,
+      "width": 1440,
+      "height": 1128,
+      "frames": 2777,
+      "fps": 25.0,
+      "metadata": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "LaunchPad \u2014 SaaS Integration Engineering Demonstration",
+        "encoder": "Lavf63.1.102"
+      },
+      "decoded_audio_sha256": "SHA256=99f5efa548d84d5279773e3e66e9bda30844792f377c2fd9d28f47d4eea3ef0d",
+      "application_frame_ssim_vs_webm": 0.999246,
+      "complete_decode_passed": true
+    }
+  },
+  "audio_quality": {
+    "input_i": "-16.16",
+    "input_tp": "-1.38",
+    "input_lra": "5.90"
+  },
+  "audio_signal_checks": {
+    "aac_sample_peak": 0.8510127663612366,
+    "clipped_samples": 0,
+    "audio_sync_correlations": [
+      {
+        "seconds": 3.5,
+        "correlation_at_identical_timestamp": 0.999985090192278
+      },
+      {
+        "seconds": 47,
+        "correlation_at_identical_timestamp": 0.9999795718635536
+      },
+      {
+        "seconds": 87.2,
+        "correlation_at_identical_timestamp": 0.9999552173032884
+      },
+      {
+        "seconds": 109,
+        "correlation_at_identical_timestamp": 0.9999851597523394
+      }
+    ],
+    "deliberate_scene_pauses": [
+      {
+        "start": 14.956666666666667,
+        "end": 16.3,
+        "seconds": 1.3433333333333337
+      },
+      {
+        "start": 25.15,
+        "end": 26.95,
+        "seconds": 1.8000000000000007
+      },
+      {
+        "start": 55.63733333333334,
+        "end": 60.95,
+        "seconds": 5.312666666666665
+      },
+      {
+        "start": 66.57066666666667,
+        "end": 69.8,
+        "seconds": 3.2293333333333294
+      },
+      {
+        "start": 72.476,
+        "end": 77.25,
+        "seconds": 4.774000000000001
+      },
+      {
+        "start": 80.822,
+        "end": 84.05,
+        "seconds": 3.2279999999999944
+      },
+      {
+        "start": 85.702,
+        "end": 87.0,
+        "seconds": 1.2980000000000018
+      },
+      {
+        "start": 88.99333333333334,
+        "end": 90.15,
+        "seconds": 1.1566666666666663
+      },
+      {
+        "start": 100.47266666666667,
+        "end": 101.5,
+        "seconds": 1.0273333333333312
+      }
+    ],
+    "spoken_words": 188
+  },
+  "captions": {
+    "cues": 25,
+    "text_exactly_matches_spoken_cut": true,
+    "no_overlapping_cues": true,
+    "lines_per_cue_max": 2,
+    "timing_method": "Kokoro clip boundaries plus local Whisper small.en word timestamps; canonical text with reviewed technical spellings"
+  },
+  "browser_checks": [
+    {
+      "name": "demo-narrated.mp4",
+      "duration": 111.08,
+      "width": 1440,
+      "height": 1000,
+      "seeks_passed": 5,
+      "vtt_cues": 25,
+      "active_recovery_caption_verified": true,
+      "unmuted_decoded_audio_detected": true,
+      "playback_advances": true
+    },
+    {
+      "name": "demo-narrated-captioned.mp4",
+      "duration": 111.08,
+      "width": 1440,
+      "height": 1128,
+      "seeks_passed": 5,
+      "vtt_cues": 25,
+      "active_recovery_caption_verified": true,
+      "unmuted_decoded_audio_detected": true,
+      "playback_advances": true
+    }
+  ],
+  "exported_frame_inspection_seconds": [
+    16.8,
+    28,
+    47,
+    78,
+    88,
+    93,
+    109
+  ],
+  "outputs": {
+    "demo-narrated.mp4": {
+      "bytes": 6618028,
+      "sha256": "602314cb4f992b12674b45c25ccf11f537f07216718fe40a1b2b13feaa9db2d0"
+    },
+    "demo-narrated-captioned.mp4": {
+      "bytes": 6815764,
+      "sha256": "266d25f6b05f80f0802796804b3047b560db2618d8380b0017ccd51511f06a22"
+    },
+    "demo-captions.srt": {
+      "bytes": 2262,
+      "sha256": "59f3f40cdd3c1325a61cd8d9f0dce61f50175f22840d54c6f949025c5d6448fe"
+    },
+    "demo-captions.vtt": {
+      "bytes": 2181,
+      "sha256": "4117e23120d1239598ff3a183e034ee1aca51811f231a6440e22b2ecd076e51d"
+    }
+  },
+  "timeline": [
+    {
+      "start": 3.25,
+      "end": 7.142,
+      "spoken_text": "LaunchPad is a local SaaS integration engineering simulator."
+    },
+    {
+      "start": 7.35,
+      "end": 9.023,
+      "spoken_text": "Both products are fictional."
+    },
+    {
+      "start": 9.23,
+      "end": 14.957,
+      "spoken_text": "The API calls, event delivery, and recovery are real, and the project does not use AI."
+    },
+    {
+      "start": 16.3,
+      "end": 21.28,
+      "spoken_text": "The setup wizard authenticates to CRM and Support over HTTP."
+    },
+    {
+      "start": 21.45,
+      "end": 25.15,
+      "spoken_text": "These status codes and latencies come from the running services."
+    },
+    {
+      "start": 26.95,
+      "end": 30.906,
+      "spoken_text": "The data contract translates contact fields into customer fields."
+    },
+    {
+      "start": 31.06,
+      "end": 35.507,
+      "spoken_text": "Each event preserves its mapping revision so retries remain reproducible."
+    },
+    {
+      "start": 35.65,
+      "end": 39.243,
+      "spoken_text": "Creating a contact saves its outbox event transactionally."
+    },
+    {
+      "start": 39.4,
+      "end": 45.084,
+      "spoken_text": "A worker signs and delivers the webhook; the receiver validates it and writes the Support customer."
+    },
+    {
+      "start": 45.35,
+      "end": 50.863,
+      "spoken_text": "Replaying the identical event adds a delivery attempt, but the customer count stays at one."
+    },
+    {
+      "start": 51.02,
+      "end": 55.637,
+      "spoken_text": "Inbox deduplication and destination idempotency protect the handoff."
+    },
+    {
+      "start": 60.95,
+      "end": 63.754,
+      "spoken_text": "Now Support returns a controlled service error."
+    },
+    {
+      "start": 64.3,
+      "end": 66.571,
+      "spoken_text": "These are real 503 responses."
+    },
+    {
+      "start": 69.8,
+      "end": 72.476,
+      "spoken_text": "The worker retries after increasing delays."
+    },
+    {
+      "start": 77.25,
+      "end": 80.822,
+      "spoken_text": "The earlier failures remain available as debugging evidence."
+    },
+    {
+      "start": 84.05,
+      "end": 85.702,
+      "spoken_text": "After restoring the service,"
+    },
+    {
+      "start": 87.0,
+      "end": 88.993,
+      "spoken_text": "replay succeeds with 200."
+    },
+    {
+      "start": 90.15,
+      "end": 95.194,
+      "spoken_text": "Reset requires explicit confirmation and replaces only app-owned demo data."
+    },
+    {
+      "start": 95.45,
+      "end": 100.473,
+      "spoken_text": "It waits for active work and queues fresh synthetic contacts through the same integration."
+    },
+    {
+      "start": 101.5,
+      "end": 110.683,
+      "spoken_text": "LaunchPad demonstrates API integration, data contracts, webhook security, and operational recovery in a repeatable engineering portfolio."
+    }
+  ],
+  "verification_limits": "Programmatic playback/audio-signal/transcript checks and visual exported-frame inspection; final personal voice preference remains an owner review."
+}
